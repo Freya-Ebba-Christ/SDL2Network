@@ -1,5 +1,5 @@
 /* 
- *    Copyright [2014] Olaf - blinky0815 - christ ]
+ *    Copyright [2014] blinky0815]
  *    Licensed under the Apache License, Version 2.0 (the "License");
  *    you may not use this file except in compliance with the License.
  *    You may obtain a copy of the License at
@@ -13,7 +13,6 @@
  *    limitations under the License.
  * 
  * Author: blinky0815
- * email: christ_o@gmx.de
  */
 
 #ifndef DATAPACKET_H
